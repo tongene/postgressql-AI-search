@@ -8,7 +8,7 @@ const ai = new GoogleGenAI({
   vertexai: true,
   project: process.env.GOOGLE_CLOUD_PROJECT!,
   location: "global",
-});
+});  
 
 //replace script with = "dev": "tsx server.ts",
 async function startServer() {
