@@ -4,7 +4,7 @@ import path from "path";
 import { createServer as createViteServer } from "vite";
 import { GoogleGenAI, Type } from "@google/genai";
 import { Pool } from "pg";
-const ai = new GoogleGenAI({
+const ai = new GoogleGenAI({ 
   vertexai: true,
   project: process.env.GOOGLE_CLOUD_PROJECT!,
   location: "global",
