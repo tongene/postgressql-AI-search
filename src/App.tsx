@@ -84,7 +84,7 @@ export default function App() {
       const res = db.exec(sqlToRun);
       setResults(res);
       setHistory((prev) => [sqlToRun, ...prev.slice(0, 19)]);
-     console.log(res)
+    
       // Auto-scroll to results
       setTimeout(() => {
         resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -131,7 +131,7 @@ export default function App() {
       runQuery(data.sampleQueries[0].sql);
     } catch (err: any) {
       setError(err.message);
-      console.log(err.message)
+    
     } finally {
       setLoading(false);
     }   
