@@ -1,6 +1,4 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src=""
-
 This contains everything you need to run app locally.
 
 ## Run Locally
